@@ -9,4 +9,10 @@
 *  [📲 Integreren]
 *  [🖲 Testen](https://github.com/RubenErhardt/connect-your-tribe-profile-card/wiki/5.-%F0%9F%A7%AATesten)
 
+***
 
+✅ Deze opdracht is done als:
+- [ ] Je hebt je visitekaartje gemaakt met Node
+- [ ] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- [ ] Je kaartje is gepubliceerd via cyclic.sh
+- [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
