@@ -5,7 +5,7 @@
 
 *  [🔍 Analyseren](https://github.com/RubenErhardt/connect-your-tribe-profile-card/wiki/%F0%9F%94%8D-Analyseren)
 *  [✍🏼 Ontwerpen](https://github.com/RubenErhardt/connect-your-tribe-profile-card/wiki/2.-%E2%9C%8D%F0%9F%8F%BC-Ontwerpen)
-*  [🛠 Bouwen]
+*  [🛠 Bouwen](https://github.com/RubenErhardt/connect-your-tribe-profile-card/wiki/3.-%F0%9F%9B%A0-Bouwen)
 *  [📲 Integreren]
 *  [🖲 Testen](https://github.com/RubenErhardt/connect-your-tribe-profile-card/wiki/5.-%F0%9F%A7%AATesten)
 
